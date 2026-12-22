@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Jason 👋
 
-<!--
-**jason8269/jason8269** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Identity & Access Management (IAM) & Privileged Access Management (PAM) Engineer**  
+*Associate of Business Administration Student | Hands-On Home Lab Builder*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Career Roadmap
+I am building practical, hands-on experience in enterprise IT support and identity security, progressing along this path:
+**Help Desk / IT Support** ➔ **IAM Analyst** ➔ **PAM Engineer** ➔ **Security & IAM Consulting**
+
+---
+
+### 🛠️ Featured Hands-On Labs
+* **[ServiceNow ITSM & Access Administration Lab](https://github.com)** – Simulated user lifecycle management (`sys_user`), RBAC role assignments (`itil`), privileged security groups (`pam_vault_admins`), and least-privilege incident resolution (`INC0010001`).
+
+---
+
+### 🏅 Foundational Training & Verified Badges
+* **Cloud Computing Fundamentals** – IBM SkillsBuild *(Credly Verified)*
+* **Introduction to Cybersecurity** – Cisco Networking Academy *(Credly Verified)*
+
+---
+
+### 🔧 Core Skills & Focus Areas
+* **Identity & Access Management:** User Provisioning, Role-Based Access Control (RBAC), Principle of Least Privilege (PoLP)
+* **IT Service Management:** ServiceNow (PDI), Ticket Triage, Incident Documentation & Audit Trails
+* **Security & Cloud Foundations:** Cloud Architecture Basics, Access Governance, Business & Risk Alignment
